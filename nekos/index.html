@@ -119,7 +119,7 @@ footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;paddin
 <script>
 const root=document.documentElement,themeBtn=document.getElementById("theme"),languageSelect=document.getElementById("language"),languageLabel=document.getElementById("languageLabel"),modal=document.getElementById("imageModal"),modalImage=document.getElementById("modalImage"),modalClose=document.getElementById("modalClose");
 let theme="light",language="en",previousFocus=null;
-try{theme=localStorage.getItem("mazbayid-theme")||"light";language=localStorage.getItem("mazbayid-language")||"en"}catch(e){}
+try{theme=localStorage.getItem("mazbayid-theme")||"light";language=localStorage.getItem("mazbayid-language-v2")||"en"}catch(e){}
 function setTheme(value){root.dataset.theme=value;themeBtn.textContent=value==="dark"?"☀":"◐";themeBtn.setAttribute("aria-pressed",String(value==="dark"));themeBtn.setAttribute("aria-label",language==="id"?"Ganti tema":"Toggle theme");document.querySelector('meta[name="theme-color"]').content=value==="dark"?"#171421":"#f8f5ff";try{localStorage.setItem("mazbayid-theme",value)}catch(e){}}
 const languageTitles={en:"NekOS — Android Launcher | MazBayID",fil:"NekOS — Android Launcher | MazBayID",ja:"NekOS — Androidランチャー | MazBayID",zh:"NekOS — Android 启动器 | MazBayID",id:"NekOS — Peluncur Android | MazBayID"};
 const languageTags={en:"en",fil:"fil",ja:"ja",zh:"zh-CN",id:"id"};
